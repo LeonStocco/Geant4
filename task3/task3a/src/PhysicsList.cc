@@ -37,6 +37,10 @@ void PhysicsList::ConstructParticle()
 
   // define gamma, e+, e- and some charged Hadrons
   emPhysicsList->ConstructParticle();
+
+    // mesons
+  G4PionPlus::PionPlusDefinition();
+  G4PionMinus::PionMinusDefinition();
 }
 
 void PhysicsList::ConstructProcess()

@@ -1,5 +1,5 @@
 CMakeFiles/exampletask3a.dir/task3a.cc.o: \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/task3a.cc \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/task3a.cc \
  /usr/include/stdc-predef.h \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4RunManager.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Event.hh \
@@ -647,22 +647,22 @@ CMakeFiles/exampletask3a.dir/task3a.cc.o: \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4UIbatch.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4UIExecutive.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4VUIshell.hh \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/DetectorConstruction.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/DetectorConstruction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/globals.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4VUserDetectorConstruction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4ThreeVector.hh \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/PrimaryGeneratorAction.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/PrimaryGeneratorAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4VUserPrimaryGeneratorAction.hh \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/StackingAction.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/StackingAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4UserStackingAction.hh \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/SteppingAction.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/SteppingAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4UserSteppingAction.hh \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/EventAction.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/EventAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4UserEventAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4String.hh \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/RunAction.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/RunAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4UserRunAction.hh \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/PhysicsList.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/PhysicsList.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4VUserPhysicsList.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4ProductionCutsTable.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4MaterialCutsCouple.hh \

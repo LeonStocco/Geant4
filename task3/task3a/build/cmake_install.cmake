@@ -1,4 +1,4 @@
-# Install script for directory: /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a
+# Install script for directory: /home/leostocco/Geant4/geant4-Exercises/task3/task3a
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -49,7 +49,7 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
          FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/bin/exampletask3a"
          RPATH "")
   endif()
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/exampletask3a")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/exampletask3a")
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/bin/exampletask3a" AND
      NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/bin/exampletask3a")
     file(RPATH_CHANGE
@@ -63,7 +63,7 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  include("/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/exampletask3a.dir/install-cxx-module-bmi-noconfig.cmake" OPTIONAL)
+  include("/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/exampletask3a.dir/install-cxx-module-bmi-noconfig.cmake" OPTIONAL)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -74,5 +74,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

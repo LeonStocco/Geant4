@@ -7,12 +7,12 @@ set(CMAKE_DEPENDS_GENERATOR "Unix Makefiles")
 # The top level Makefile was generated from the following files:
 set(CMAKE_MAKEFILE_DEPENDS
   "CMakeCache.txt"
-  "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/CMakeLists.txt"
+  "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/CMakeLists.txt"
   "CMakeFiles/3.28.3/CMakeCCompiler.cmake"
   "CMakeFiles/3.28.3/CMakeCXXCompiler.cmake"
   "CMakeFiles/3.28.3/CMakeSystem.cmake"
-  "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/vis.mac"
-  "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/visQt.mac"
+  "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/vis.mac"
+  "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/visQt.mac"
   "/home/leostocco/Geant4/geant4-install/lib/cmake/Geant4/G4EXPATShim.cmake"
   "/home/leostocco/Geant4/geant4-install/lib/cmake/Geant4/G4X11Shim.cmake"
   "/home/leostocco/Geant4/geant4-install/lib/cmake/Geant4/Geant4Config.cmake"

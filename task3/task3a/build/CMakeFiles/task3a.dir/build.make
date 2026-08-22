@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a
+CMAKE_SOURCE_DIR = /home/leostocco/Geant4/geant4-Exercises/task3/task3a
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build
+CMAKE_BINARY_DIR = /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build
 
 # Utility rule file for task3a.
 
@@ -81,6 +81,6 @@ CMakeFiles/task3a.dir/clean:
 .PHONY : CMakeFiles/task3a.dir/clean
 
 CMakeFiles/task3a.dir/depend:
-	cd /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/task3a.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/leostocco/Geant4/geant4-Exercises/task3/task3a /home/leostocco/Geant4/geant4-Exercises/task3/task3a /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/task3a.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/task3a.dir/depend
 

@@ -1,5 +1,5 @@
 CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o: \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/PhysicsList.cc \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/PhysicsList.cc \
  /usr/include/stdc-predef.h \
  /home/leostocco/Geant4/geant4-install/include/Geant4/globals.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4ios.hh \
@@ -225,7 +225,7 @@ CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o: \
  /usr/include/c++/13/bits/parse_numbers.h \
  /usr/include/c++/13/bits/std_mutex.h \
  /usr/include/c++/13/bits/unique_lock.h \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/PhysicsList.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/PhysicsList.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4VUserPhysicsList.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4ParticleDefinition.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4PDefManager.hh \

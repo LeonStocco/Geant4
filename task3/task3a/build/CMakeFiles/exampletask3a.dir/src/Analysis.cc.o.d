@@ -1,7 +1,7 @@
 CMakeFiles/exampletask3a.dir/src/Analysis.cc.o: \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/Analysis.cc \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/Analysis.cc \
  /usr/include/stdc-predef.h \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/Analysis.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/Analysis.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/globals.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4ios.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Types.hh \
@@ -289,4 +289,87 @@ CMakeFiles/exampletask3a.dir/src/Analysis.cc.o: \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Gamma.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4ParticleDefinition.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Electron.hh \
- /home/leostocco/Geant4/geant4-install/include/Geant4/G4Positron.hh
+ /home/leostocco/Geant4/geant4-install/include/Geant4/G4Positron.hh \
+ /home/leostocco/ROOT/root/include/TROOT.h \
+ /home/leostocco/ROOT/root/include/TDirectory.h \
+ /home/leostocco/ROOT/root/include/TNamed.h \
+ /home/leostocco/ROOT/root/include/TObject.h \
+ /home/leostocco/ROOT/root/include/Rtypes.h \
+ /home/leostocco/ROOT/root/include/RtypesCore.h \
+ /home/leostocco/ROOT/root/include/ROOT/RConfig.hxx \
+ /home/leostocco/ROOT/root/include/ROOT/../RVersion.h \
+ /home/leostocco/ROOT/root/include/ROOT/../ROOT/RVersion.hxx \
+ /home/leostocco/ROOT/root/include/RConfigure.h \
+ /home/leostocco/ROOT/root/include/DllImport.h \
+ /home/leostocco/ROOT/root/include/strtok.h \
+ /home/leostocco/ROOT/root/include/strlcpy.h \
+ /home/leostocco/ROOT/root/include/snprintf.h \
+ /home/leostocco/ROOT/root/include/TGenericClassInfo.h \
+ /home/leostocco/ROOT/root/include/TSchemaHelper.h \
+ /home/leostocco/ROOT/root/include/TIsAProxy.h \
+ /home/leostocco/ROOT/root/include/TVirtualIsAProxy.h \
+ /home/leostocco/ROOT/root/include/TStorage.h \
+ /home/leostocco/ROOT/root/include/TVersionCheck.h \
+ /home/leostocco/ROOT/root/include/RVersion.h /usr/include/c++/13/cstdarg \
+ /home/leostocco/ROOT/root/include/TString.h \
+ /home/leostocco/ROOT/root/include/ROOT/TypeTraits.hxx \
+ /usr/include/c++/13/memory \
+ /usr/include/c++/13/bits/stl_raw_storage_iter.h \
+ /usr/include/c++/13/bits/align.h \
+ /usr/include/c++/13/bits/shared_ptr_atomic.h \
+ /usr/include/c++/13/backward/auto_ptr.h \
+ /usr/include/c++/13/pstl/glue_memory_defs.h \
+ /home/leostocco/ROOT/root/include/TClass.h \
+ /home/leostocco/ROOT/root/include/TDictionary.h \
+ /home/leostocco/ROOT/root/include/ESTLType.h \
+ /home/leostocco/ROOT/root/include/TSchemaRule.h \
+ /home/leostocco/ROOT/root/include/TObjArray.h \
+ /home/leostocco/ROOT/root/include/TSeqCollection.h \
+ /home/leostocco/ROOT/root/include/TCollection.h \
+ /home/leostocco/ROOT/root/include/TIterator.h \
+ /home/leostocco/ROOT/root/include/TVirtualRWMutex.h \
+ /home/leostocco/ROOT/root/include/TVirtualMutex.h \
+ /home/leostocco/ROOT/root/include/ROOT/RRangeCast.hxx \
+ /home/leostocco/ROOT/root/include/ROOT/RSpan.hxx \
+ /home/leostocco/ROOT/root/include/ROOT/span.hxx \
+ /usr/include/c++/13/iterator /usr/include/c++/13/bits/stream_iterator.h \
+ /usr/include/c++/13/cassert /usr/include/assert.h \
+ /usr/include/c++/13/unordered_set \
+ /usr/include/c++/13/bits/unordered_set.h \
+ /home/leostocco/ROOT/root/include/TUUID.h \
+ /home/leostocco/ROOT/root/include/TList.h \
+ /home/leostocco/ROOT/root/include/TBuffer.h \
+ /home/leostocco/ROOT/root/include/TDataType.h \
+ /home/leostocco/ROOT/root/include/Bytes.h \
+ /home/leostocco/ROOT/root/include/Byteswap.h \
+ /home/leostocco/ROOT/root/include/TFile.h \
+ /home/leostocco/ROOT/root/include/Compression.h \
+ /home/leostocco/ROOT/root/include/ROOT/RConfig.hxx \
+ /home/leostocco/ROOT/root/include/TDirectoryFile.h \
+ /home/leostocco/ROOT/root/include/TDatime.h \
+ /home/leostocco/ROOT/root/include/TUrl.h \
+ /home/leostocco/ROOT/root/include/ROOT/RConcurrentHashColl.hxx \
+ /home/leostocco/ROOT/root/include/Rtypes.h /usr/include/c++/13/optional \
+ /home/leostocco/ROOT/root/include/TH1D.h \
+ /home/leostocco/ROOT/root/include/TH1.h \
+ /home/leostocco/ROOT/root/include/TAxis.h \
+ /home/leostocco/ROOT/root/include/TAttAxis.h \
+ /home/leostocco/ROOT/root/include/TArrayD.h \
+ /home/leostocco/ROOT/root/include/TArray.h \
+ /home/leostocco/ROOT/root/include/TAttLine.h \
+ /home/leostocco/ROOT/root/include/TAttFill.h \
+ /home/leostocco/ROOT/root/include/TAttMarker.h \
+ /home/leostocco/ROOT/root/include/TArrayC.h \
+ /home/leostocco/ROOT/root/include/TArrayS.h \
+ /home/leostocco/ROOT/root/include/TArrayI.h \
+ /home/leostocco/ROOT/root/include/TArrayL64.h \
+ /home/leostocco/ROOT/root/include/TArrayF.h \
+ /home/leostocco/ROOT/root/include/Foption.h \
+ /home/leostocco/ROOT/root/include/ROOT/EExecutionPolicy.hxx \
+ /home/leostocco/ROOT/root/include/TVectorFfwd.h \
+ /home/leostocco/ROOT/root/include/TVectorDfwd.h \
+ /home/leostocco/ROOT/root/include/TFitResultPtr.h \
+ /usr/include/c++/13/cfloat \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/float.h \
+ /usr/include/c++/13/numeric /usr/include/c++/13/bits/stl_numeric.h \
+ /usr/include/c++/13/pstl/glue_numeric_defs.h

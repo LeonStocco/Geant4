@@ -1,7 +1,7 @@
 CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o: \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/SteppingAction.cc \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/SteppingAction.cc \
  /usr/include/stdc-predef.h \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/SteppingAction.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/SteppingAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/globals.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4ios.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Types.hh \
@@ -371,7 +371,7 @@ CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o: \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Track.icc \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Step.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4VTouchable.hh \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/Analysis.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/Analysis.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/Randomize.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/CLHEP/Random/Randomize.h \
  /home/leostocco/Geant4/geant4-install/include/Geant4/CLHEP/Random/DualRand.h \

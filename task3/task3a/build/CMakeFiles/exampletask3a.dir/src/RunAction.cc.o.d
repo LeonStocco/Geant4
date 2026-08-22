@@ -1,7 +1,7 @@
 CMakeFiles/exampletask3a.dir/src/RunAction.cc.o: \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/RunAction.cc \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/RunAction.cc \
  /usr/include/stdc-predef.h \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/RunAction.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/RunAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4UserRunAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Types.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4GlobalConfig.hh \
@@ -499,5 +499,5 @@ CMakeFiles/exampletask3a.dir/src/RunAction.cc.o: \
  /home/leostocco/Geant4/geant4-install/include/Geant4/rundefs.hh \
  /usr/include/c++/13/list /usr/include/c++/13/bits/stl_list.h \
  /usr/include/c++/13/bits/list.tcc \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/Analysis.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/Analysis.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/globals.hh

@@ -1,7 +1,7 @@
 CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o: \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/StackingAction.cc \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/StackingAction.cc \
  /usr/include/stdc-predef.h \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/StackingAction.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/StackingAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/globals.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4ios.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Types.hh \
@@ -370,4 +370,4 @@ CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o: \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4TrackVector.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Step.icc \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Track.hh \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/Analysis.hh
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/Analysis.hh

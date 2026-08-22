@@ -1,7 +1,7 @@
 CMakeFiles/exampletask3a.dir/src/EventAction.cc.o: \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/EventAction.cc \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/EventAction.cc \
  /usr/include/stdc-predef.h \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/EventAction.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/EventAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4UserEventAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4String.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Types.hh \
@@ -265,5 +265,5 @@ CMakeFiles/exampletask3a.dir/src/EventAction.cc.o: \
  /home/leostocco/Geant4/geant4-install/include/Geant4/PTL/Types.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/PTL/Utility.hh \
  /usr/include/c++/13/utility /usr/include/c++/13/bits/stl_relops.h \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/Analysis.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/Analysis.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/globals.hh

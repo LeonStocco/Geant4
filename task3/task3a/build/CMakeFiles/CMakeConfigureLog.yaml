@@ -28,7 +28,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
       
       The C compiler identification is GNU, found in:
-        /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/3.28.3/CompilerIdC/a.out
+        /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/3.28.3/CompilerIdC/a.out
       
   -
     kind: "message-v1"
@@ -50,7 +50,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is GNU, found in:
-        /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/3.28.3/CompilerIdCXX/a.out
+        /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/3.28.3/CompilerIdCXX/a.out
       
   -
     kind: "try_compile-v1"
@@ -61,21 +61,21 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-ESpxvC"
-      binary: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-ESpxvC"
+      source: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-HYY9KV"
+      binary: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-HYY9KV"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
     buildResult:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-ESpxvC'
+        Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-HYY9KV'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e8e16/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_e8e16.dir/build.make CMakeFiles/cmTC_e8e16.dir/build
-        gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-ESpxvC'
-        Building C object CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o
-        /usr/bin/cc   -v -o CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_77c20/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_77c20.dir/build.make CMakeFiles/cmTC_77c20.dir/build
+        gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-HYY9KV'
+        Building C object CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -85,8 +85,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e8e16.dir/'
-         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_e8e16.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cckRO86H.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_77c20.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_77c20.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccrdosno.s
         GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -103,15 +103,15 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: b220a7f1a1f69970d969d254ad9ec166
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e8e16.dir/'
-         as -v --64 -o CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o /tmp/cckRO86H.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_77c20.dir/'
+         as -v --64 -o CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o /tmp/ccrdosno.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_e8e16
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e8e16.dir/link.txt --verbose=1
-        /usr/bin/cc  -v -rdynamic CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o -o cmTC_e8e16 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_77c20
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_77c20.dir/link.txt --verbose=1
+        /usr/bin/cc  -v -rdynamic CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o -o cmTC_77c20 
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
@@ -124,10 +124,10 @@ events:
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_e8e16' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e8e16.'
-         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cc6EH2hV.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_e8e16 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
-        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_e8e16' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e8e16.'
-        gmake[1]: Leaving directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-ESpxvC'
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_77c20' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_77c20.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccFBZGSm.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_77c20 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_77c20' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_77c20.'
+        gmake[1]: Leaving directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-HYY9KV'
         
       exitCode: 0
   -
@@ -161,13 +161,13 @@ events:
     message: |
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        ignore line: [Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-ESpxvC']
+        ignore line: [Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-HYY9KV']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e8e16/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_e8e16.dir/build.make CMakeFiles/cmTC_e8e16.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-ESpxvC']
-        ignore line: [Building C object CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_77c20/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_77c20.dir/build.make CMakeFiles/cmTC_77c20.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-HYY9KV']
+        ignore line: [Building C object CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -177,8 +177,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e8e16.dir/']
-        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_e8e16.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cckRO86H.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_77c20.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_77c20.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccrdosno.s]
         ignore line: [GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)]
         ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
@@ -195,15 +195,15 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: b220a7f1a1f69970d969d254ad9ec166]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e8e16.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o /tmp/cckRO86H.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_77c20.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o /tmp/ccrdosno.s]
         ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_e8e16]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e8e16.dir/link.txt --verbose=1]
-        ignore line: [/usr/bin/cc  -v -rdynamic CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o -o cmTC_e8e16 ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_77c20]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_77c20.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/cc  -v -rdynamic CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o -o cmTC_77c20 ]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
@@ -216,13 +216,13 @@ events:
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_e8e16' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e8e16.']
-        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cc6EH2hV.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_e8e16 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_77c20' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_77c20.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccFBZGSm.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_77c20 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/cc6EH2hV.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccFBZGSm.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -241,7 +241,7 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_e8e16] ==> ignore
+          arg [cmTC_77c20] ==> ignore
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
@@ -253,7 +253,7 @@ events:
           arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
-          arg [CMakeFiles/cmTC_e8e16.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_77c20.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lgcc] ==> lib [gcc]
           arg [--push-state] ==> ignore
           arg [--as-needed] ==> ignore
@@ -293,21 +293,21 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-UExlj8"
-      binary: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-UExlj8"
+      source: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-0zDiXM"
+      binary: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-0zDiXM"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
     buildResult:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-UExlj8'
+        Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-0zDiXM'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b8798/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_b8798.dir/build.make CMakeFiles/cmTC_b8798.dir/build
-        gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-UExlj8'
-        Building CXX object CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -v -o CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0f6d1/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0f6d1.dir/build.make CMakeFiles/cmTC_0f6d1.dir/build
+        gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-0zDiXM'
+        Building CXX object CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -317,8 +317,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b8798.dir/'
-         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_b8798.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccSM8JKy.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_0f6d1.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_0f6d1.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccGS5osY.s
         GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -339,15 +339,15 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: 7896445e4990772fdae9dc0659a99266
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b8798.dir/'
-         as -v --64 -o CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccSM8JKy.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_0f6d1.dir/'
+         as -v --64 -o CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccGS5osY.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_b8798
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b8798.dir/link.txt --verbose=1
-        /usr/bin/c++  -v -rdynamic CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_b8798 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_0f6d1
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0f6d1.dir/link.txt --verbose=1
+        /usr/bin/c++  -v -rdynamic CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_0f6d1 
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
@@ -360,10 +360,10 @@ events:
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_b8798' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_b8798.'
-         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccH9Xm3R.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_b8798 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
-        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_b8798' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_b8798.'
-        gmake[1]: Leaving directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-UExlj8'
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_0f6d1' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_0f6d1.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccabrpqd.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_0f6d1 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_0f6d1' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_0f6d1.'
+        gmake[1]: Leaving directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-0zDiXM'
         
       exitCode: 0
   -
@@ -403,13 +403,13 @@ events:
     message: |
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        ignore line: [Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-UExlj8']
+        ignore line: [Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-0zDiXM']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b8798/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_b8798.dir/build.make CMakeFiles/cmTC_b8798.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-UExlj8']
-        ignore line: [Building CXX object CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0f6d1/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_0f6d1.dir/build.make CMakeFiles/cmTC_0f6d1.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-0zDiXM']
+        ignore line: [Building CXX object CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -419,8 +419,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b8798.dir/']
-        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_b8798.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccSM8JKy.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_0f6d1.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_0f6d1.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccGS5osY.s]
         ignore line: [GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)]
         ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
@@ -441,15 +441,15 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 7896445e4990772fdae9dc0659a99266]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b8798.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccSM8JKy.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_0f6d1.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccGS5osY.s]
         ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_b8798]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b8798.dir/link.txt --verbose=1]
-        ignore line: [/usr/bin/c++  -v -rdynamic CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_b8798 ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_0f6d1]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0f6d1.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/c++  -v -rdynamic CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_0f6d1 ]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
@@ -462,13 +462,13 @@ events:
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_b8798' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_b8798.']
-        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccH9Xm3R.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_b8798 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-rdynamic' '-o' 'cmTC_0f6d1' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_0f6d1.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccabrpqd.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -export-dynamic -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_0f6d1 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccH9Xm3R.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccabrpqd.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -487,7 +487,7 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_b8798] ==> ignore
+          arg [cmTC_0f6d1] ==> ignore
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
@@ -499,7 +499,7 @@ events:
           arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
-          arg [CMakeFiles/cmTC_b8798.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_0f6d1.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -541,8 +541,8 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-lzRLdL"
-      binary: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-lzRLdL"
+      source: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-J7u6qz"
+      binary: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-J7u6qz"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -552,17 +552,17 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-lzRLdL'
+        Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-J7u6qz'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_9c45c/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_9c45c.dir/build.make CMakeFiles/cmTC_9c45c.dir/build
-        gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-lzRLdL'
-        Building C object CMakeFiles/cmTC_9c45c.dir/src.c.o
-        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_9c45c.dir/src.c.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-lzRLdL/src.c
-        Linking C executable cmTC_9c45c
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9c45c.dir/link.txt --verbose=1
-        /usr/bin/cc CMakeFiles/cmTC_9c45c.dir/src.c.o -o cmTC_9c45c 
-        gmake[1]: Leaving directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-lzRLdL'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_07f14/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_07f14.dir/build.make CMakeFiles/cmTC_07f14.dir/build
+        gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-J7u6qz'
+        Building C object CMakeFiles/cmTC_07f14.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_07f14.dir/src.c.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-J7u6qz/src.c
+        Linking C executable cmTC_07f14
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_07f14.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_07f14.dir/src.c.o -o cmTC_07f14 
+        gmake[1]: Leaving directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-J7u6qz'
         
       exitCode: 0
   -
@@ -576,8 +576,8 @@ events:
     checks:
       - "Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so"
     directories:
-      source: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-V4KZGi"
-      binary: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-V4KZGi"
+      source: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-6pylQO"
+      binary: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-6pylQO"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -587,17 +587,17 @@ events:
       variable: "X11_LIB_X11_SOLO"
       cached: true
       stdout: |
-        Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-V4KZGi'
+        Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-6pylQO'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_438c3/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_438c3.dir/build.make CMakeFiles/cmTC_438c3.dir/build
-        gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-V4KZGi'
-        Building C object CMakeFiles/cmTC_438c3.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=XOpenDisplay -o CMakeFiles/cmTC_438c3.dir/CheckFunctionExists.c.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-V4KZGi/CheckFunctionExists.c
-        Linking C executable cmTC_438c3
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_438c3.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_438c3.dir/CheckFunctionExists.c.o -o cmTC_438c3  /usr/lib/x86_64-linux-gnu/libX11.so /usr/lib/x86_64-linux-gnu/libXext.so 
-        gmake[1]: Leaving directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-V4KZGi'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5e15f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5e15f.dir/build.make CMakeFiles/cmTC_5e15f.dir/build
+        gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-6pylQO'
+        Building C object CMakeFiles/cmTC_5e15f.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=XOpenDisplay -o CMakeFiles/cmTC_5e15f.dir/CheckFunctionExists.c.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-6pylQO/CheckFunctionExists.c
+        Linking C executable cmTC_5e15f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5e15f.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_5e15f.dir/CheckFunctionExists.c.o -o cmTC_5e15f  /usr/lib/x86_64-linux-gnu/libX11.so /usr/lib/x86_64-linux-gnu/libXext.so 
+        gmake[1]: Leaving directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-6pylQO'
         
       exitCode: 0
   -
@@ -611,8 +611,8 @@ events:
     checks:
       - "Looking for gethostbyname"
     directories:
-      source: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-j8N3xg"
-      binary: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-j8N3xg"
+      source: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-dOcLgV"
+      binary: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-dOcLgV"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -622,17 +622,17 @@ events:
       variable: "CMAKE_HAVE_GETHOSTBYNAME"
       cached: true
       stdout: |
-        Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-j8N3xg'
+        Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-dOcLgV'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2ad7c/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_2ad7c.dir/build.make CMakeFiles/cmTC_2ad7c.dir/build
-        gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-j8N3xg'
-        Building C object CMakeFiles/cmTC_2ad7c.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=gethostbyname -o CMakeFiles/cmTC_2ad7c.dir/CheckFunctionExists.c.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-j8N3xg/CheckFunctionExists.c
-        Linking C executable cmTC_2ad7c
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2ad7c.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_2ad7c.dir/CheckFunctionExists.c.o -o cmTC_2ad7c 
-        gmake[1]: Leaving directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-j8N3xg'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b1f68/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b1f68.dir/build.make CMakeFiles/cmTC_b1f68.dir/build
+        gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-dOcLgV'
+        Building C object CMakeFiles/cmTC_b1f68.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=gethostbyname -o CMakeFiles/cmTC_b1f68.dir/CheckFunctionExists.c.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-dOcLgV/CheckFunctionExists.c
+        Linking C executable cmTC_b1f68
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b1f68.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_b1f68.dir/CheckFunctionExists.c.o -o cmTC_b1f68 
+        gmake[1]: Leaving directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-dOcLgV'
         
       exitCode: 0
   -
@@ -646,8 +646,8 @@ events:
     checks:
       - "Looking for connect"
     directories:
-      source: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-5elns4"
-      binary: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-5elns4"
+      source: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-R0pNeW"
+      binary: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-R0pNeW"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -657,17 +657,17 @@ events:
       variable: "CMAKE_HAVE_CONNECT"
       cached: true
       stdout: |
-        Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-5elns4'
+        Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-R0pNeW'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3d67f/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_3d67f.dir/build.make CMakeFiles/cmTC_3d67f.dir/build
-        gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-5elns4'
-        Building C object CMakeFiles/cmTC_3d67f.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=connect -o CMakeFiles/cmTC_3d67f.dir/CheckFunctionExists.c.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-5elns4/CheckFunctionExists.c
-        Linking C executable cmTC_3d67f
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3d67f.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_3d67f.dir/CheckFunctionExists.c.o -o cmTC_3d67f 
-        gmake[1]: Leaving directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-5elns4'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4e965/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4e965.dir/build.make CMakeFiles/cmTC_4e965.dir/build
+        gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-R0pNeW'
+        Building C object CMakeFiles/cmTC_4e965.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=connect -o CMakeFiles/cmTC_4e965.dir/CheckFunctionExists.c.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-R0pNeW/CheckFunctionExists.c
+        Linking C executable cmTC_4e965
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4e965.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_4e965.dir/CheckFunctionExists.c.o -o cmTC_4e965 
+        gmake[1]: Leaving directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-R0pNeW'
         
       exitCode: 0
   -
@@ -681,8 +681,8 @@ events:
     checks:
       - "Looking for remove"
     directories:
-      source: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-ADHPdC"
-      binary: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-ADHPdC"
+      source: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-C9Ax6K"
+      binary: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-C9Ax6K"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -692,17 +692,17 @@ events:
       variable: "CMAKE_HAVE_REMOVE"
       cached: true
       stdout: |
-        Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-ADHPdC'
+        Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-C9Ax6K'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ccdd5/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_ccdd5.dir/build.make CMakeFiles/cmTC_ccdd5.dir/build
-        gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-ADHPdC'
-        Building C object CMakeFiles/cmTC_ccdd5.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=remove -o CMakeFiles/cmTC_ccdd5.dir/CheckFunctionExists.c.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-ADHPdC/CheckFunctionExists.c
-        Linking C executable cmTC_ccdd5
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ccdd5.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_ccdd5.dir/CheckFunctionExists.c.o -o cmTC_ccdd5 
-        gmake[1]: Leaving directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-ADHPdC'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0b067/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0b067.dir/build.make CMakeFiles/cmTC_0b067.dir/build
+        gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-C9Ax6K'
+        Building C object CMakeFiles/cmTC_0b067.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=remove -o CMakeFiles/cmTC_0b067.dir/CheckFunctionExists.c.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-C9Ax6K/CheckFunctionExists.c
+        Linking C executable cmTC_0b067
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0b067.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_0b067.dir/CheckFunctionExists.c.o -o cmTC_0b067 
+        gmake[1]: Leaving directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-C9Ax6K'
         
       exitCode: 0
   -
@@ -716,8 +716,8 @@ events:
     checks:
       - "Looking for shmat"
     directories:
-      source: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-kdE5t0"
-      binary: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-kdE5t0"
+      source: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-5Ev3PV"
+      binary: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-5Ev3PV"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -727,17 +727,17 @@ events:
       variable: "CMAKE_HAVE_SHMAT"
       cached: true
       stdout: |
-        Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-kdE5t0'
+        Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-5Ev3PV'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6b1da/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_6b1da.dir/build.make CMakeFiles/cmTC_6b1da.dir/build
-        gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-kdE5t0'
-        Building C object CMakeFiles/cmTC_6b1da.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=shmat -o CMakeFiles/cmTC_6b1da.dir/CheckFunctionExists.c.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-kdE5t0/CheckFunctionExists.c
-        Linking C executable cmTC_6b1da
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6b1da.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_6b1da.dir/CheckFunctionExists.c.o -o cmTC_6b1da 
-        gmake[1]: Leaving directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-kdE5t0'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_52817/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_52817.dir/build.make CMakeFiles/cmTC_52817.dir/build
+        gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-5Ev3PV'
+        Building C object CMakeFiles/cmTC_52817.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=shmat -o CMakeFiles/cmTC_52817.dir/CheckFunctionExists.c.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-5Ev3PV/CheckFunctionExists.c
+        Linking C executable cmTC_52817
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_52817.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_52817.dir/CheckFunctionExists.c.o -o cmTC_52817 
+        gmake[1]: Leaving directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-5Ev3PV'
         
       exitCode: 0
   -
@@ -751,8 +751,8 @@ events:
     checks:
       - "Looking for IceConnectionNumber in ICE"
     directories:
-      source: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-EN65YP"
-      binary: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-EN65YP"
+      source: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-6V5vwb"
+      binary: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-6V5vwb"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -762,17 +762,17 @@ events:
       variable: "CMAKE_LIB_ICE_HAS_ICECONNECTIONNUMBER"
       cached: true
       stdout: |
-        Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-EN65YP'
+        Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-6V5vwb'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_bc4de/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_bc4de.dir/build.make CMakeFiles/cmTC_bc4de.dir/build
-        gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-EN65YP'
-        Building C object CMakeFiles/cmTC_bc4de.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=IceConnectionNumber -o CMakeFiles/cmTC_bc4de.dir/CheckFunctionExists.c.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-EN65YP/CheckFunctionExists.c
-        Linking C executable cmTC_bc4de
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bc4de.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=IceConnectionNumber CMakeFiles/cmTC_bc4de.dir/CheckFunctionExists.c.o -o cmTC_bc4de  -lICE 
-        gmake[1]: Leaving directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-EN65YP'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cc187/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cc187.dir/build.make CMakeFiles/cmTC_cc187.dir/build
+        gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-6V5vwb'
+        Building C object CMakeFiles/cmTC_cc187.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=IceConnectionNumber -o CMakeFiles/cmTC_cc187.dir/CheckFunctionExists.c.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-6V5vwb/CheckFunctionExists.c
+        Linking C executable cmTC_cc187
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cc187.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=IceConnectionNumber CMakeFiles/cmTC_cc187.dir/CheckFunctionExists.c.o -o cmTC_cc187  -lICE 
+        gmake[1]: Leaving directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-6V5vwb'
         
       exitCode: 0
   -
@@ -785,8 +785,8 @@ events:
       - "CMakeLists.txt:30 (find_package)"
     description: "Detecting C OpenMP compiler info"
     directories:
-      source: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-MUAllr"
-      binary: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-MUAllr"
+      source: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-fAfCcp"
+      binary: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-fAfCcp"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -796,13 +796,13 @@ events:
       variable: "OpenMP_COMPILE_RESULT_C_fopenmp"
       cached: true
       stdout: |
-        Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-MUAllr'
+        Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-fAfCcp'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_34ac3/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_34ac3.dir/build.make CMakeFiles/cmTC_34ac3.dir/build
-        gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-MUAllr'
-        Building C object CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o
-        /usr/bin/cc   -fopenmp -v -o CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-MUAllr/OpenMPTryFlag.c
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d1c45/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d1c45.dir/build.make CMakeFiles/cmTC_d1c45.dir/build
+        gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-fAfCcp'
+        Building C object CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o
+        /usr/bin/cc   -fopenmp -v -o CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-fAfCcp/OpenMPTryFlag.c
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -812,8 +812,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_34ac3.dir/'
-         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu -D_REENTRANT /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-MUAllr/OpenMPTryFlag.c -quiet -dumpdir CMakeFiles/cmTC_34ac3.dir/ -dumpbase OpenMPTryFlag.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccXZGK7A.s
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_d1c45.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu -D_REENTRANT /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-fAfCcp/OpenMPTryFlag.c -quiet -dumpdir CMakeFiles/cmTC_d1c45.dir/ -dumpbase OpenMPTryFlag.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccUBvP6o.s
         GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -830,15 +830,15 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: b220a7f1a1f69970d969d254ad9ec166
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_34ac3.dir/'
-         as -v --64 -o CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o /tmp/ccXZGK7A.s
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_d1c45.dir/'
+         as -v --64 -o CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o /tmp/ccUBvP6o.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.'
-        Linking C executable cmTC_34ac3
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_34ac3.dir/link.txt --verbose=1
-        /usr/bin/cc  -fopenmp -v CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o -o cmTC_34ac3  -v 
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.'
+        Linking C executable cmTC_d1c45
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d1c45.dir/link.txt --verbose=1
+        /usr/bin/cc  -fopenmp -v CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o -o cmTC_d1c45  -v 
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
@@ -852,10 +852,10 @@ events:
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
         Reading specs from /usr/lib/gcc/x86_64-linux-gnu/13/libgomp.spec
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_34ac3' '-v' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_34ac3.'
-         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccvbpnyf.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_34ac3 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o -lgomp -lgcc --push-state --as-needed -lgcc_s --pop-state -lpthread -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_34ac3' '-v' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_34ac3.'
-        gmake[1]: Leaving directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-MUAllr'
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_d1c45' '-v' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_d1c45.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cch9W1bZ.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_d1c45 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o -lgomp -lgcc --push-state --as-needed -lgcc_s --pop-state -lpthread -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_d1c45' '-v' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_d1c45.'
+        gmake[1]: Leaving directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-fAfCcp'
         
       exitCode: 0
   -
@@ -869,13 +869,13 @@ events:
     message: |
       Parsed C OpenMP implicit link information from above output:
         link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        ignore line: [Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-MUAllr']
+        ignore line: [Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-fAfCcp']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_34ac3/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_34ac3.dir/build.make CMakeFiles/cmTC_34ac3.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-MUAllr']
-        ignore line: [Building C object CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o]
-        ignore line: [/usr/bin/cc   -fopenmp -v -o CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-MUAllr/OpenMPTryFlag.c]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d1c45/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_d1c45.dir/build.make CMakeFiles/cmTC_d1c45.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-fAfCcp']
+        ignore line: [Building C object CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o]
+        ignore line: [/usr/bin/cc   -fopenmp -v -o CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-fAfCcp/OpenMPTryFlag.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -885,8 +885,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_34ac3.dir/']
-        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu -D_REENTRANT /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-MUAllr/OpenMPTryFlag.c -quiet -dumpdir CMakeFiles/cmTC_34ac3.dir/ -dumpbase OpenMPTryFlag.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccXZGK7A.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_d1c45.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu -D_REENTRANT /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-fAfCcp/OpenMPTryFlag.c -quiet -dumpdir CMakeFiles/cmTC_d1c45.dir/ -dumpbase OpenMPTryFlag.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccUBvP6o.s]
         ignore line: [GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)]
         ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
@@ -903,15 +903,15 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: b220a7f1a1f69970d969d254ad9ec166]
-        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_34ac3.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o /tmp/ccXZGK7A.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_d1c45.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o /tmp/ccUBvP6o.s]
         ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.']
-        ignore line: [Linking C executable cmTC_34ac3]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_34ac3.dir/link.txt --verbose=1]
-        ignore line: [/usr/bin/cc  -fopenmp -v CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o -o cmTC_34ac3  -v ]
+        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.']
+        ignore line: [Linking C executable cmTC_d1c45]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d1c45.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/cc  -fopenmp -v CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o -o cmTC_d1c45  -v ]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
@@ -925,13 +925,13 @@ events:
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
         ignore line: [Reading specs from /usr/lib/gcc/x86_64-linux-gnu/13/libgomp.spec]
-        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_34ac3' '-v' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_34ac3.']
-        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccvbpnyf.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_34ac3 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o -lgomp -lgcc --push-state --as-needed -lgcc_s --pop-state -lpthread -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_d1c45' '-v' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_d1c45.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cch9W1bZ.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_d1c45 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o -lgomp -lgcc --push-state --as-needed -lgcc_s --pop-state -lpthread -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o]
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccvbpnyf.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cch9W1bZ.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
@@ -950,7 +950,7 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_34ac3] ==> ignore
+          arg [cmTC_d1c45] ==> ignore
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib]
@@ -959,7 +959,7 @@ events:
           arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
-          arg [CMakeFiles/cmTC_34ac3.dir/OpenMPTryFlag.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_d1c45.dir/OpenMPTryFlag.c.o] ==> ignore
           arg [-lgomp] ==> lib [gomp]
           arg [-lgcc] ==> lib [gcc]
           arg [--push-state] ==> ignore
@@ -997,8 +997,8 @@ events:
       - "CMakeLists.txt:30 (find_package)"
     description: "Detecting CXX OpenMP compiler info"
     directories:
-      source: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-8GdrHE"
-      binary: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-8GdrHE"
+      source: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-RXzeR7"
+      binary: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-RXzeR7"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1008,13 +1008,13 @@ events:
       variable: "OpenMP_COMPILE_RESULT_CXX_fopenmp"
       cached: true
       stdout: |
-        Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-8GdrHE'
+        Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-RXzeR7'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_31a15/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_31a15.dir/build.make CMakeFiles/cmTC_31a15.dir/build
-        gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-8GdrHE'
-        Building CXX object CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o
-        /usr/bin/c++   -fopenmp -v -o CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-8GdrHE/OpenMPTryFlag.cpp
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_89035/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_89035.dir/build.make CMakeFiles/cmTC_89035.dir/build
+        gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-RXzeR7'
+        Building CXX object CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o
+        /usr/bin/c++   -fopenmp -v -o CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-RXzeR7/OpenMPTryFlag.cpp
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -1024,8 +1024,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_31a15.dir/'
-         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D_REENTRANT /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-8GdrHE/OpenMPTryFlag.cpp -quiet -dumpdir CMakeFiles/cmTC_31a15.dir/ -dumpbase OpenMPTryFlag.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccOh4S8C.s
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_89035.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D_REENTRANT /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-RXzeR7/OpenMPTryFlag.cpp -quiet -dumpdir CMakeFiles/cmTC_89035.dir/ -dumpbase OpenMPTryFlag.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccJkOCde.s
         GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -1046,15 +1046,15 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: 7896445e4990772fdae9dc0659a99266
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_31a15.dir/'
-         as -v --64 -o CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o /tmp/ccOh4S8C.s
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_89035.dir/'
+         as -v --64 -o CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o /tmp/ccJkOCde.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.'
-        Linking CXX executable cmTC_31a15
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_31a15.dir/link.txt --verbose=1
-        /usr/bin/c++  -fopenmp -v CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o -o cmTC_31a15  -v 
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.'
+        Linking CXX executable cmTC_89035
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_89035.dir/link.txt --verbose=1
+        /usr/bin/c++  -fopenmp -v CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o -o cmTC_89035  -v 
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
@@ -1068,10 +1068,10 @@ events:
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
         Reading specs from /usr/lib/gcc/x86_64-linux-gnu/13/libgomp.spec
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_31a15' '-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_31a15.'
-         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccPT6FWw.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_31a15 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o -lstdc++ -lm -lgomp -lgcc_s -lgcc -lpthread -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_31a15' '-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_31a15.'
-        gmake[1]: Leaving directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-8GdrHE'
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_89035' '-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_89035.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccUWCzyb.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_89035 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o -lstdc++ -lm -lgomp -lgcc_s -lgcc -lpthread -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_89035' '-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_89035.'
+        gmake[1]: Leaving directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-RXzeR7'
         
       exitCode: 0
   -
@@ -1085,13 +1085,13 @@ events:
     message: |
       Parsed CXX OpenMP implicit link information from above output:
         link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        ignore line: [Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-8GdrHE']
+        ignore line: [Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-RXzeR7']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_31a15/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_31a15.dir/build.make CMakeFiles/cmTC_31a15.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-8GdrHE']
-        ignore line: [Building CXX object CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o]
-        ignore line: [/usr/bin/c++   -fopenmp -v -o CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-8GdrHE/OpenMPTryFlag.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_89035/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_89035.dir/build.make CMakeFiles/cmTC_89035.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-RXzeR7']
+        ignore line: [Building CXX object CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o]
+        ignore line: [/usr/bin/c++   -fopenmp -v -o CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-RXzeR7/OpenMPTryFlag.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -1101,8 +1101,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_31a15.dir/']
-        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D_REENTRANT /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-8GdrHE/OpenMPTryFlag.cpp -quiet -dumpdir CMakeFiles/cmTC_31a15.dir/ -dumpbase OpenMPTryFlag.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccOh4S8C.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_89035.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D_REENTRANT /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-RXzeR7/OpenMPTryFlag.cpp -quiet -dumpdir CMakeFiles/cmTC_89035.dir/ -dumpbase OpenMPTryFlag.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccJkOCde.s]
         ignore line: [GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)]
         ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
@@ -1123,15 +1123,15 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 7896445e4990772fdae9dc0659a99266]
-        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_31a15.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o /tmp/ccOh4S8C.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_89035.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o /tmp/ccJkOCde.s]
         ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.']
-        ignore line: [Linking CXX executable cmTC_31a15]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_31a15.dir/link.txt --verbose=1]
-        ignore line: [/usr/bin/c++  -fopenmp -v CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o -o cmTC_31a15  -v ]
+        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.']
+        ignore line: [Linking CXX executable cmTC_89035]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_89035.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/c++  -fopenmp -v CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o -o cmTC_89035  -v ]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
@@ -1145,13 +1145,13 @@ events:
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
         ignore line: [Reading specs from /usr/lib/gcc/x86_64-linux-gnu/13/libgomp.spec]
-        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_31a15' '-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_31a15.']
-        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccPT6FWw.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_31a15 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o -lstdc++ -lm -lgomp -lgcc_s -lgcc -lpthread -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_89035' '-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_89035.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccUWCzyb.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_89035 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o -lstdc++ -lm -lgomp -lgcc_s -lgcc -lpthread -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o]
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccPT6FWw.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccUWCzyb.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
@@ -1170,7 +1170,7 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_31a15] ==> ignore
+          arg [cmTC_89035] ==> ignore
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib]
@@ -1179,7 +1179,7 @@ events:
           arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
-          arg [CMakeFiles/cmTC_31a15.dir/OpenMPTryFlag.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_89035.dir/OpenMPTryFlag.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgomp] ==> lib [gomp]
@@ -1213,8 +1213,8 @@ events:
       - "CMakeLists.txt:30 (find_package)"
     description: "Detecting C OpenMP version"
     directories:
-      source: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-PFVzKh"
-      binary: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-PFVzKh"
+      source: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-tZF3ge"
+      binary: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-tZF3ge"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1224,17 +1224,17 @@ events:
       variable: "OpenMP_SPECTEST_C_"
       cached: true
       stdout: |
-        Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-PFVzKh'
+        Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-tZF3ge'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_20c77/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_20c77.dir/build.make CMakeFiles/cmTC_20c77.dir/build
-        gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-PFVzKh'
-        Building C object CMakeFiles/cmTC_20c77.dir/OpenMPCheckVersion.c.o
-        /usr/bin/cc   -fopenmp -o CMakeFiles/cmTC_20c77.dir/OpenMPCheckVersion.c.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-PFVzKh/OpenMPCheckVersion.c
-        Linking C executable cmTC_20c77
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_20c77.dir/link.txt --verbose=1
-        /usr/bin/cc  -fopenmp CMakeFiles/cmTC_20c77.dir/OpenMPCheckVersion.c.o -o cmTC_20c77 
-        gmake[1]: Leaving directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-PFVzKh'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1e942/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1e942.dir/build.make CMakeFiles/cmTC_1e942.dir/build
+        gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-tZF3ge'
+        Building C object CMakeFiles/cmTC_1e942.dir/OpenMPCheckVersion.c.o
+        /usr/bin/cc   -fopenmp -o CMakeFiles/cmTC_1e942.dir/OpenMPCheckVersion.c.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-tZF3ge/OpenMPCheckVersion.c
+        Linking C executable cmTC_1e942
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1e942.dir/link.txt --verbose=1
+        /usr/bin/cc  -fopenmp CMakeFiles/cmTC_1e942.dir/OpenMPCheckVersion.c.o -o cmTC_1e942 
+        gmake[1]: Leaving directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-tZF3ge'
         
       exitCode: 0
   -
@@ -1247,8 +1247,8 @@ events:
       - "CMakeLists.txt:30 (find_package)"
     description: "Detecting CXX OpenMP version"
     directories:
-      source: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-OcUoPQ"
-      binary: "/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-OcUoPQ"
+      source: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-wjeRVS"
+      binary: "/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-wjeRVS"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1258,17 +1258,17 @@ events:
       variable: "OpenMP_SPECTEST_CXX_"
       cached: true
       stdout: |
-        Change Dir: '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-OcUoPQ'
+        Change Dir: '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-wjeRVS'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e5fd1/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_e5fd1.dir/build.make CMakeFiles/cmTC_e5fd1.dir/build
-        gmake[1]: Entering directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-OcUoPQ'
-        Building CXX object CMakeFiles/cmTC_e5fd1.dir/OpenMPCheckVersion.cpp.o
-        /usr/bin/c++   -fopenmp -o CMakeFiles/cmTC_e5fd1.dir/OpenMPCheckVersion.cpp.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-OcUoPQ/OpenMPCheckVersion.cpp
-        Linking CXX executable cmTC_e5fd1
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e5fd1.dir/link.txt --verbose=1
-        /usr/bin/c++  -fopenmp CMakeFiles/cmTC_e5fd1.dir/OpenMPCheckVersion.cpp.o -o cmTC_e5fd1 
-        gmake[1]: Leaving directory '/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-OcUoPQ'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b72e3/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b72e3.dir/build.make CMakeFiles/cmTC_b72e3.dir/build
+        gmake[1]: Entering directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-wjeRVS'
+        Building CXX object CMakeFiles/cmTC_b72e3.dir/OpenMPCheckVersion.cpp.o
+        /usr/bin/c++   -fopenmp -o CMakeFiles/cmTC_b72e3.dir/OpenMPCheckVersion.cpp.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-wjeRVS/OpenMPCheckVersion.cpp
+        Linking CXX executable cmTC_b72e3
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b72e3.dir/link.txt --verbose=1
+        /usr/bin/c++  -fopenmp CMakeFiles/cmTC_b72e3.dir/OpenMPCheckVersion.cpp.o -o cmTC_b72e3 
+        gmake[1]: Leaving directory '/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/CMakeScratch/TryCompile-wjeRVS'
         
       exitCode: 0
 ...

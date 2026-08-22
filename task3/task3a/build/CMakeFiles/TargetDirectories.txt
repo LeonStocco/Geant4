@@ -1,8 +1,8 @@
-/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/exampletask3a.dir
-/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/task3a.dir
-/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/edit_cache.dir
-/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/rebuild_cache.dir
-/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/list_install_components.dir
-/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/install.dir
-/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/install/local.dir
-/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/install/strip.dir
+/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/exampletask3a.dir
+/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/task3a.dir
+/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/edit_cache.dir
+/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/rebuild_cache.dir
+/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/list_install_components.dir
+/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/install.dir
+/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/install/local.dir
+/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/install/strip.dir

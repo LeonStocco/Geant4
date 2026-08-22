@@ -11,7 +11,7 @@ project(task3a)
 # to build a batch mode only executable
 #
 option(WITH_GEANT4_UIVIS "Build example with Geant4 UI and Vis drivers" ON)
-option(G4ANALYSIS_USE "use ROOT" ON)
+option(G4ANALYSIS_USE_ROOT "use ROOT" ON)
 if(WITH_GEANT4_UIVIS)
   find_package(Geant4 REQUIRED ui_all vis_all)
 else()
@@ -28,6 +28,7 @@ include(${Geant4_USE_FILE})
 # Find ROOT (required package)
 #
 find_package(ROOT REQUIRED)
+add_definitions(-DG4ANALYSIS_USE_ROOT)
 
 #----------------------------------------------------------------------------
 

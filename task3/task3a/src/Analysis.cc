@@ -64,7 +64,7 @@ void Analysis::PrepareNewRun(const G4Run* /*aRun*/ )
   if(m_ROOT_file) {
     G4cout << "ROOT file task3.root is created " << G4endl;
   } else {
-    G4Exception("ROOT file task3.root has not been created!");
+    G4Exception("Analysis::PrepareNewRun", "Analysis001", FatalException, "ROOT file task3.root has not been created!");;
   }
 
   // create histograms

@@ -1,7 +1,7 @@
 CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.o: \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/PrimaryGeneratorAction.cc \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/PrimaryGeneratorAction.cc \
  /usr/include/stdc-predef.h \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/PrimaryGeneratorAction.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/PrimaryGeneratorAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4VUserPrimaryGeneratorAction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Event.hh \
  /usr/include/c++/13/set /usr/include/c++/13/bits/requires_hosted.h \

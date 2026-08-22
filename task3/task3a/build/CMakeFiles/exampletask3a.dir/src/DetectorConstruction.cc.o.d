@@ -1,7 +1,7 @@
 CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o: \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/DetectorConstruction.cc \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/DetectorConstruction.cc \
  /usr/include/stdc-predef.h \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/DetectorConstruction.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/DetectorConstruction.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/globals.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4ios.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Types.hh \
@@ -349,7 +349,7 @@ CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o: \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Color.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4VisAttributes.icc \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4Colour.hh \
- /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/include/Analysis.hh \
+ /home/leostocco/Geant4/geant4-Exercises/task3/task3a/include/Analysis.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4GeometryManager.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4SmartVoxelStat.hh \
  /home/leostocco/Geant4/geant4-install/include/Geant4/G4SDManager.hh \

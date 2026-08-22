@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a
+CMAKE_SOURCE_DIR = /home/leostocco/Geant4/geant4-Exercises/task3/task3a
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build
+CMAKE_BINARY_DIR = /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/exampletask3a.dir/depend.make
@@ -70,130 +70,130 @@ include CMakeFiles/exampletask3a.dir/progress.make
 include CMakeFiles/exampletask3a.dir/flags.make
 
 CMakeFiles/exampletask3a.dir/task3a.cc.o: CMakeFiles/exampletask3a.dir/flags.make
-CMakeFiles/exampletask3a.dir/task3a.cc.o: /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/task3a.cc
+CMakeFiles/exampletask3a.dir/task3a.cc.o: /home/leostocco/Geant4/geant4-Exercises/task3/task3a/task3a.cc
 CMakeFiles/exampletask3a.dir/task3a.cc.o: CMakeFiles/exampletask3a.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/exampletask3a.dir/task3a.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/task3a.cc.o -MF CMakeFiles/exampletask3a.dir/task3a.cc.o.d -o CMakeFiles/exampletask3a.dir/task3a.cc.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/task3a.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/exampletask3a.dir/task3a.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/task3a.cc.o -MF CMakeFiles/exampletask3a.dir/task3a.cc.o.d -o CMakeFiles/exampletask3a.dir/task3a.cc.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/task3a.cc
 
 CMakeFiles/exampletask3a.dir/task3a.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/exampletask3a.dir/task3a.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/task3a.cc > CMakeFiles/exampletask3a.dir/task3a.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/geant4-Exercises/task3/task3a/task3a.cc > CMakeFiles/exampletask3a.dir/task3a.cc.i
 
 CMakeFiles/exampletask3a.dir/task3a.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/exampletask3a.dir/task3a.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/task3a.cc -o CMakeFiles/exampletask3a.dir/task3a.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/geant4-Exercises/task3/task3a/task3a.cc -o CMakeFiles/exampletask3a.dir/task3a.cc.s
 
 CMakeFiles/exampletask3a.dir/src/Analysis.cc.o: CMakeFiles/exampletask3a.dir/flags.make
-CMakeFiles/exampletask3a.dir/src/Analysis.cc.o: /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/Analysis.cc
+CMakeFiles/exampletask3a.dir/src/Analysis.cc.o: /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/Analysis.cc
 CMakeFiles/exampletask3a.dir/src/Analysis.cc.o: CMakeFiles/exampletask3a.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/exampletask3a.dir/src/Analysis.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/Analysis.cc.o -MF CMakeFiles/exampletask3a.dir/src/Analysis.cc.o.d -o CMakeFiles/exampletask3a.dir/src/Analysis.cc.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/Analysis.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/exampletask3a.dir/src/Analysis.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/Analysis.cc.o -MF CMakeFiles/exampletask3a.dir/src/Analysis.cc.o.d -o CMakeFiles/exampletask3a.dir/src/Analysis.cc.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/Analysis.cc
 
 CMakeFiles/exampletask3a.dir/src/Analysis.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/exampletask3a.dir/src/Analysis.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/Analysis.cc > CMakeFiles/exampletask3a.dir/src/Analysis.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/Analysis.cc > CMakeFiles/exampletask3a.dir/src/Analysis.cc.i
 
 CMakeFiles/exampletask3a.dir/src/Analysis.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/exampletask3a.dir/src/Analysis.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/Analysis.cc -o CMakeFiles/exampletask3a.dir/src/Analysis.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/Analysis.cc -o CMakeFiles/exampletask3a.dir/src/Analysis.cc.s
 
 CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o: CMakeFiles/exampletask3a.dir/flags.make
-CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o: /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/DetectorConstruction.cc
+CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o: /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/DetectorConstruction.cc
 CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o: CMakeFiles/exampletask3a.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o -MF CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o.d -o CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/DetectorConstruction.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o -MF CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o.d -o CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/DetectorConstruction.cc
 
 CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/DetectorConstruction.cc > CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/DetectorConstruction.cc > CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.i
 
 CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/DetectorConstruction.cc -o CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/DetectorConstruction.cc -o CMakeFiles/exampletask3a.dir/src/DetectorConstruction.cc.s
 
 CMakeFiles/exampletask3a.dir/src/EventAction.cc.o: CMakeFiles/exampletask3a.dir/flags.make
-CMakeFiles/exampletask3a.dir/src/EventAction.cc.o: /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/EventAction.cc
+CMakeFiles/exampletask3a.dir/src/EventAction.cc.o: /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/EventAction.cc
 CMakeFiles/exampletask3a.dir/src/EventAction.cc.o: CMakeFiles/exampletask3a.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/exampletask3a.dir/src/EventAction.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/EventAction.cc.o -MF CMakeFiles/exampletask3a.dir/src/EventAction.cc.o.d -o CMakeFiles/exampletask3a.dir/src/EventAction.cc.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/EventAction.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/exampletask3a.dir/src/EventAction.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/EventAction.cc.o -MF CMakeFiles/exampletask3a.dir/src/EventAction.cc.o.d -o CMakeFiles/exampletask3a.dir/src/EventAction.cc.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/EventAction.cc
 
 CMakeFiles/exampletask3a.dir/src/EventAction.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/exampletask3a.dir/src/EventAction.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/EventAction.cc > CMakeFiles/exampletask3a.dir/src/EventAction.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/EventAction.cc > CMakeFiles/exampletask3a.dir/src/EventAction.cc.i
 
 CMakeFiles/exampletask3a.dir/src/EventAction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/exampletask3a.dir/src/EventAction.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/EventAction.cc -o CMakeFiles/exampletask3a.dir/src/EventAction.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/EventAction.cc -o CMakeFiles/exampletask3a.dir/src/EventAction.cc.s
 
 CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o: CMakeFiles/exampletask3a.dir/flags.make
-CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o: /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/PhysicsList.cc
+CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o: /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/PhysicsList.cc
 CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o: CMakeFiles/exampletask3a.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o -MF CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o.d -o CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/PhysicsList.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o -MF CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o.d -o CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/PhysicsList.cc
 
 CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/PhysicsList.cc > CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/PhysicsList.cc > CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.i
 
 CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/PhysicsList.cc -o CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/PhysicsList.cc -o CMakeFiles/exampletask3a.dir/src/PhysicsList.cc.s
 
 CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.o: CMakeFiles/exampletask3a.dir/flags.make
-CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.o: /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/PrimaryGeneratorAction.cc
+CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.o: /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/PrimaryGeneratorAction.cc
 CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.o: CMakeFiles/exampletask3a.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.o -MF CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.o.d -o CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/PrimaryGeneratorAction.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.o -MF CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.o.d -o CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/PrimaryGeneratorAction.cc
 
 CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/PrimaryGeneratorAction.cc > CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/PrimaryGeneratorAction.cc > CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.i
 
 CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/PrimaryGeneratorAction.cc -o CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/PrimaryGeneratorAction.cc -o CMakeFiles/exampletask3a.dir/src/PrimaryGeneratorAction.cc.s
 
 CMakeFiles/exampletask3a.dir/src/RunAction.cc.o: CMakeFiles/exampletask3a.dir/flags.make
-CMakeFiles/exampletask3a.dir/src/RunAction.cc.o: /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/RunAction.cc
+CMakeFiles/exampletask3a.dir/src/RunAction.cc.o: /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/RunAction.cc
 CMakeFiles/exampletask3a.dir/src/RunAction.cc.o: CMakeFiles/exampletask3a.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/exampletask3a.dir/src/RunAction.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/RunAction.cc.o -MF CMakeFiles/exampletask3a.dir/src/RunAction.cc.o.d -o CMakeFiles/exampletask3a.dir/src/RunAction.cc.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/RunAction.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/exampletask3a.dir/src/RunAction.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/RunAction.cc.o -MF CMakeFiles/exampletask3a.dir/src/RunAction.cc.o.d -o CMakeFiles/exampletask3a.dir/src/RunAction.cc.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/RunAction.cc
 
 CMakeFiles/exampletask3a.dir/src/RunAction.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/exampletask3a.dir/src/RunAction.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/RunAction.cc > CMakeFiles/exampletask3a.dir/src/RunAction.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/RunAction.cc > CMakeFiles/exampletask3a.dir/src/RunAction.cc.i
 
 CMakeFiles/exampletask3a.dir/src/RunAction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/exampletask3a.dir/src/RunAction.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/RunAction.cc -o CMakeFiles/exampletask3a.dir/src/RunAction.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/RunAction.cc -o CMakeFiles/exampletask3a.dir/src/RunAction.cc.s
 
 CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o: CMakeFiles/exampletask3a.dir/flags.make
-CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o: /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/StackingAction.cc
+CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o: /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/StackingAction.cc
 CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o: CMakeFiles/exampletask3a.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o -MF CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o.d -o CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/StackingAction.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o -MF CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o.d -o CMakeFiles/exampletask3a.dir/src/StackingAction.cc.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/StackingAction.cc
 
 CMakeFiles/exampletask3a.dir/src/StackingAction.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/exampletask3a.dir/src/StackingAction.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/StackingAction.cc > CMakeFiles/exampletask3a.dir/src/StackingAction.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/StackingAction.cc > CMakeFiles/exampletask3a.dir/src/StackingAction.cc.i
 
 CMakeFiles/exampletask3a.dir/src/StackingAction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/exampletask3a.dir/src/StackingAction.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/StackingAction.cc -o CMakeFiles/exampletask3a.dir/src/StackingAction.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/StackingAction.cc -o CMakeFiles/exampletask3a.dir/src/StackingAction.cc.s
 
 CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o: CMakeFiles/exampletask3a.dir/flags.make
-CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o: /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/SteppingAction.cc
+CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o: /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/SteppingAction.cc
 CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o: CMakeFiles/exampletask3a.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o -MF CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o.d -o CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o -c /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/SteppingAction.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o -MF CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o.d -o CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.o -c /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/SteppingAction.cc
 
 CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/SteppingAction.cc > CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/SteppingAction.cc > CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.i
 
 CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/src/SteppingAction.cc -o CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/leostocco/Geant4/geant4-Exercises/task3/task3a/src/SteppingAction.cc -o CMakeFiles/exampletask3a.dir/src/SteppingAction.cc.s
 
 # Object files for target exampletask3a
 exampletask3a_OBJECTS = \
@@ -286,7 +286,7 @@ exampletask3a: /home/leostocco/Geant4/geant4-install/lib/libG4global.so
 exampletask3a: /home/leostocco/Geant4/geant4-install/lib/libG4clhep.so
 exampletask3a: /home/leostocco/Geant4/geant4-install/lib/libG4ptl.so.2.3.3
 exampletask3a: CMakeFiles/exampletask3a.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable exampletask3a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable exampletask3a"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/exampletask3a.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -298,6 +298,6 @@ CMakeFiles/exampletask3a.dir/clean:
 .PHONY : CMakeFiles/exampletask3a.dir/clean
 
 CMakeFiles/exampletask3a.dir/depend:
-	cd /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build /home/leostocco/Geant4/Exercises-Geant4/Exercises/task3/task3a/build/CMakeFiles/exampletask3a.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/leostocco/Geant4/geant4-Exercises/task3/task3a /home/leostocco/Geant4/geant4-Exercises/task3/task3a /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build /home/leostocco/Geant4/geant4-Exercises/task3/task3a/build/CMakeFiles/exampletask3a.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/exampletask3a.dir/depend
 
