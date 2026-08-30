@@ -11,8 +11,6 @@
 #include "G4VProcess.hh"
 #include "G4ProcessType.hh"
 
-#include "Analysis.hh"
-
 StackingAction::StackingAction()
   : analysis(0)
 {
@@ -35,16 +33,7 @@ StackingAction::ClassifyNewTrack( const G4Track * aTrack ) {
       analysis->AddTrack(aTrack);
     }
   }
-
-
   return result;
-
-
-
-
-
-
-
 }
 
 

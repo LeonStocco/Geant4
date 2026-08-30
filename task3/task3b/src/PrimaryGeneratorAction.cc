@@ -5,13 +5,13 @@
  */
 
 #include "PrimaryGeneratorAction.hh"
-#include "PrimaryGeneratorAction.hh"
 
 #include "G4Event.hh"
 #include "G4ParticleGun.hh"
 #include "G4GeneralParticleSource.hh"
 #include "G4ParticleTable.hh"
 #include "G4ParticleDefinition.hh"
+#include "G4SystemOfUnits.hh"
 
 
 PrimaryGeneratorAction::PrimaryGeneratorAction()
@@ -39,17 +39,17 @@ G4VPrimaryGenerator* PrimaryGeneratorAction::InitializeGPS()
 
   // particle type
   G4ParticleTable* particleTable = G4ParticleTable::GetParticleTable();
-  G4ParticleDefinition* muon = particleTable->FindParticle("geantino");  
-  gps->GetCurrentSource()->SetParticleDefinition(muon);
+  G4ParticleDefinition* particle = particleTable->FindParticle("geantino");  
+  gps->GetCurrentSource()->SetParticleDefinition(particle);
 
   // set energy distribution
   G4SPSEneDistribution *eneDist = gps->GetCurrentSource()->GetEneDist() ;
-  eneDist->SetEnergyDisType("Mono"); // or gauss
-  eneDist->SetMonoEnergy(1.0*keV);
+  eneDist->SetEnergyDisType("Mono");
+  eneDist->SetMonoEnergy(2.0 *GeV);
 
   // set position distribution
   G4SPSPosDistribution *posDist = gps->GetCurrentSource()->GetPosDist();
-  posDist->SetPosDisType("Point");  // or Point,Plane,Volume,Beam
+  posDist->SetPosDisType("Point");
   posDist->SetCentreCoords(G4ThreeVector(0.0*cm,0.0*cm,0.0*cm));
 
   // set angular distribution

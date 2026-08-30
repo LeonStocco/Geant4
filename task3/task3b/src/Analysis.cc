@@ -12,6 +12,7 @@
 #include "Analysis.hh"
 #include "G4UnitsTable.hh"
 #include "G4Track.hh"
+#include "G4SystemOfUnits.hh"
 
 #include "TH1D.h"
 #include "TFile.h"
@@ -40,9 +41,9 @@ void Analysis::AddTrack( const G4Track * aTrack )
 
 
     histos[fDecayPosZ]->Fill(pos.z()/m);
-    histos[fDecayTime]->Fill(time/millisecond);
-    if (mom.z()>0) histos[fDecayTimeForward]->Fill(time/millisecond);
-    else histos[fDecayTimeBackward]->Fill(time/millisecond);
+    histos[fDecayTime]->Fill(time/microsecond);
+    if (mom.z()>0) histos[fDecayTimeForward]->Fill(time/microsecond);
+    else histos[fDecayTimeBackward]->Fill(time/microsecond);
   }
 }
 
@@ -61,9 +62,9 @@ void Analysis::PrepareNewRun(const G4Run* /*aRun*/ )
 
 	TH1D *h=0;
 	// create Histograms
-	histos.push_back(h=new TH1D("decayPos","Z Position of Decay",100,0.8*m,(0.8+2.24)*m) );
+	histos.push_back(h=new TH1D("decayPos","Z Position",100, 0.8, 3.04));
 	h->GetYaxis()->SetTitle("events");
-	h->GetXaxis()->SetTitle("t_{decay} #mus");
+	h->GetXaxis()->SetTitle("Z position [m]");
 	h->StatOverflows();
 	histos.push_back(h=new TH1D("decayTime","Time of Decay",200,0,20 ) ); //microsecond
 	h->GetYaxis()->SetTitle("events");
@@ -107,6 +108,7 @@ void Analysis::EndOfRun(const G4Run* aRun)
 	for (size_t i=0; i<histos.size();++i) 
 	  histos[i]->Write();
 	outfile->Close();
+	delete outfile;
 	// delete histos
 	for (size_t i=0; i<histos.size();++i) 
 	  delete histos[i];

@@ -29,15 +29,7 @@
 #include "G4eBremsstrahlung.hh"
 #include "G4eplusAnnihilation.hh"
 
-#include "G4MuMultipleScattering.hh"
-#include "G4MuIonisation.hh"
-#include "G4MuBremsstrahlung.hh"
-#include "G4MuPairProduction.hh"
-
-#include "G4hMultipleScattering.hh"
-#include "G4hIonisation.hh"
-#include "G4hBremsstrahlung.hh"
-#include "G4hPairProduction.hh"
+#include "G4SystemOfUnits.hh"
 
 
 PhysicsList::PhysicsList():  G4VUserPhysicsList()
@@ -69,15 +61,13 @@ void PhysicsList::ConstructParticle()
   //   - add particle definitions for mu+ and mu- here
   // ********************************************************************************
 
- 
-  // ---
-
+  G4MuonPlus::MuonPlusDefinition();
+  G4MuonMinus::MuonMinusDefinition();
 
   G4NeutrinoE::NeutrinoEDefinition();
   G4AntiNeutrinoE::AntiNeutrinoEDefinition();
   G4NeutrinoMu::NeutrinoMuDefinition();
   G4AntiNeutrinoMu::AntiNeutrinoMuDefinition();
-
 
   // gamma
   G4Gamma::Gamma();
@@ -94,7 +84,7 @@ void PhysicsList::ConstructParticle()
   //      G4DecayWithSpin
   // ********************************************************************************
   //
-  /*
+  
   G4DecayTable* MuonPlusDecayTable = new G4DecayTable();
   MuonPlusDecayTable -> Insert(new G4MuonDecayChannelWithSpin("mu+",0.986));
   MuonPlusDecayTable -> Insert(new G4MuonRadiativeDecayChannelWithSpin("mu+",0.014));
@@ -104,8 +94,7 @@ void PhysicsList::ConstructParticle()
   MuonMinusDecayTable -> Insert(new G4MuonDecayChannelWithSpin("mu-",0.986));
   MuonMinusDecayTable -> Insert(new G4MuonRadiativeDecayChannelWithSpin("mu-",0.014));
   G4MuonMinus::MuonMinusDefinition() -> SetDecayTable(MuonMinusDecayTable);
-  */
-  // ---
+  
 }
 
 void PhysicsList::ConstructProcess()
@@ -118,9 +107,9 @@ void PhysicsList::ConstructProcess()
 
 void PhysicsList::ConstructEM()
 {
-  theParticleIterator->reset();
-  while( (*theParticleIterator)() ){
-    G4ParticleDefinition* particle = theParticleIterator->value();
+  GetParticleIterator()->reset();
+  while( (*GetParticleIterator())() ){
+    G4ParticleDefinition* particle = GetParticleIterator()->value();
     G4ProcessManager* pmanager = particle->GetProcessManager();
     G4String particleName = particle->GetParticleName();
     
@@ -151,14 +140,13 @@ void PhysicsList::ConstructEM()
       //  - Add the processes G4MuIonisation, G4MuBremsstrahlung, G4MuPairProduction, 
       //    and also G4MuMultipleScattering, what order is needed?
       // ********************************************************************************
-      /*
-      pmanager->AddProcess(new G4MuMultipleScattering,-1, 1, 1);
-      pmanager->AddProcess(...);
-      ...
-      */
+      
+      pmanager->AddProcess(new G4MuMultipleScattering, -1, 1, 1);
+      pmanager->AddProcess(new G4MuIonisation, -1, 2, 2);
+      pmanager->AddProcess(new G4MuBremsstrahlung, -1, 3, 3);
+      pmanager->AddProcess(new G4MuPairProduction, -1, 4, 4);
       // ---       
-    } else if (particleName == "pi-" ||
-               particleName == "pi+"    ) {
+    } else if (particleName == "pi-" || particleName == "pi+"    ) {
       //pion  
       pmanager->AddProcess(new G4hMultipleScattering, -1, 1, 1);
       pmanager->AddProcess(new G4hIonisation,         -1, 2, 2);
@@ -178,26 +166,27 @@ void PhysicsList::ConstructDecay()
   // Task 3.b - Exercise 7
   //   - Change the muon decay process to a G4DecayWithSpin. 
   // ********************************************************************************
-  /*
-  G4Decay* theDecayProcess = new G4Decay();
+  
+  G4Decay* theDecayProcess = new G4DecayWithSpin();
 
-  G4ParticleDefinition* muMinus= G4MuonMinus::MuonMinusDefinition();
- 
+  // mu-
+  G4ParticleDefinition* muMinus = G4MuonMinus::MuonMinusDefinition();
   G4ProcessManager* muMinusManager = muMinus->GetProcessManager();
-  ...
-  */
-
-  //  G4ParticleDefinition* muPlus = G4MuonPlus::MuonPlusDefinition();
-  //  .... 
-
-  // ---
+  muMinusManager->AddProcess(theDecayProcess);
+  muMinusManager->SetProcessOrdering(theDecayProcess, idxAtRest);
+  muMinusManager->SetProcessOrdering(theDecayProcess, idxPostStep);
+  
+  // mu+
+  G4ParticleDefinition* muPlus = G4MuonPlus::MuonPlusDefinition();
+  G4ProcessManager* muPlusManager = muPlus->GetProcessManager();
+  muPlusManager->AddProcess(theDecayProcess);
+  muPlusManager->SetProcessOrdering(theDecayProcess, idxAtRest);
+  muPlusManager->SetProcessOrdering(theDecayProcess, idxPostStep);
  }
 
 void PhysicsList::SetCuts()
 {
-  //G4VUserPhysicsList::SetCutsWithDefault method sets 
-  //the default cut value for all particle types 
-  //
+  //G4VUserPhysicsList::SetCutsWithDefault method sets the default cut value for all particle types 
   SetCutsWithDefault();
      
   if (verboseLevel>0) DumpCutValuesTable();
