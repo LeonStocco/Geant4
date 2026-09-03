@@ -24,7 +24,6 @@
 #include "EventAction.hh"
 #include "RunAction.hh"
 
-#include "PhysicsList.hh"
 #include "QGSP_BERT.hh"
 
 #include "G4RadioactiveDecayPhysics.hh"
@@ -47,7 +46,7 @@ int main(int argc,char** argv)
   G4VUserDetectorConstruction* detector = new DetectorConstruction();
   runManager->SetUserInitialization(detector);
 
-  G4VUserPhysicsList* physics = new QGSP_BERT();//new PhysicsList();
+  G4VUserPhysicsList* physics = new QGSP_BERT();
   runManager->SetUserInitialization(physics);
 
   // mandatory User Action classes

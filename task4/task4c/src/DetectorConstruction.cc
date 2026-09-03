@@ -23,6 +23,7 @@
 
 #include "HadCaloSensitiveDetector.hh"
 #include "G4SDManager.hh"
+#include "G4SystemOfUnits.hh"
 
 DetectorConstruction::DetectorConstruction()
 {
@@ -52,12 +53,6 @@ void DetectorConstruction::DefineMaterials()
 	//Em calo
 	pbw04   = man->FindOrBuildMaterial("G4_PbWO4");
 	//Had calo
-	// Liquid Argon has a  X0 = 10.971 cm  and  lambda_I = 65.769 cm.
-	//G4double density = 1.4*g/cm3;
-	//G4double  a = 39.95*g/mole;
-	//G4int z = 18;
-	//lar = new G4Material( "LiquidArgon", z, a, density );
-
 	lar = man->FindOrBuildMaterial("G4_lAr");
 	fe = man->FindOrBuildMaterial("G4_Fe");
 
@@ -129,7 +124,7 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 	ConstructTelescope();
 
 	//Construction of the EM calorimeter
-	//ConstructEMCalo();
+	ConstructEMCalo();
 
 	//Construction of the Had calorimeter
 	ConstructHadCalo();
@@ -143,7 +138,7 @@ G4VPhysicalVolume* DetectorConstruction::Construct()
 		white(1.0,1.0,1.0);
 
 	logicWorld -> SetVisAttributes(new G4VisAttributes(white));
-	logicWorld -> SetVisAttributes(G4VisAttributes::Invisible);
+	logicWorld -> SetVisAttributes(G4VisAttributes::GetInvisible());
     
 	//always return the physical World
 	//

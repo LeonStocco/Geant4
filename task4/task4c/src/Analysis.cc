@@ -86,11 +86,23 @@ void Analysis::EndOfRun(const G4Run* aRun)
 	G4cout<<"================="<<G4endl;
 	G4cout<<"Summary for run: "<<aRun->GetRunID()<<G4endl;
 	G4cout<<"\t Event processed: "<<numEvents<<G4endl;
-	G4cout<<"\t Average number of secondaries: "<<thisRunTotSecondaries/numEvents<<G4endl;
-	G4cout<<"\t Average energy in EM calo: "<<G4BestUnit(thisRunTotEM/numEvents,"Energy")<<G4endl;
-	G4cout<<"\t Average energy in Had calo: "<<G4BestUnit(totHadCalo/numEvents,"Energy")<<G4endl;
+	if ( numEvents > 0 )
+	{
+		const G4double eventCount = static_cast<G4double>(numEvents);
+		G4cout<<"\t Average number of secondaries: "
+		      <<thisRunTotSecondaries/eventCount<<G4endl;
+		G4cout<<"\t Average energy in EM calo: "
+		      <<G4BestUnit(thisRunTotEM/eventCount,"Energy")<<G4endl;
+		G4cout<<"\t Average energy in Had calo: "
+		      <<G4BestUnit(totHadCalo/eventCount,"Energy")<<G4endl;
+	}
 	for ( int layer = 0 ; layer < NUMLAYERS ; ++layer)
 	{
-		G4cout<<"\t\t Average energy in Layer "<<layer<<": "<<G4BestUnit(thisRunTotHad[layer],"Energy")<<G4endl;
+		const G4double averageLayerEnergy =
+			numEvents > 0
+				? thisRunTotHad[layer] / static_cast<G4double>(numEvents)
+				: 0.;
+		G4cout<<"\t\t Average energy in Layer "<<layer<<": "
+		      <<G4BestUnit(averageLayerEnergy,"Energy")<<G4endl;
 	}
 }

@@ -1,0 +1,8 @@
+/home/leostocco/Geant4/geant4-Exercises/task4/task4c/build/CMakeFiles/exampletask4c.dir
+/home/leostocco/Geant4/geant4-Exercises/task4/task4c/build/CMakeFiles/task4c.dir
+/home/leostocco/Geant4/geant4-Exercises/task4/task4c/build/CMakeFiles/edit_cache.dir
+/home/leostocco/Geant4/geant4-Exercises/task4/task4c/build/CMakeFiles/rebuild_cache.dir
+/home/leostocco/Geant4/geant4-Exercises/task4/task4c/build/CMakeFiles/list_install_components.dir
+/home/leostocco/Geant4/geant4-Exercises/task4/task4c/build/CMakeFiles/install.dir
+/home/leostocco/Geant4/geant4-Exercises/task4/task4c/build/CMakeFiles/install/local.dir
+/home/leostocco/Geant4/geant4-Exercises/task4/task4c/build/CMakeFiles/install/strip.dir

@@ -46,7 +46,7 @@ int main(int argc,char** argv)
   G4VUserDetectorConstruction* detector = new DetectorConstruction();
   runManager->SetUserInitialization(detector);
 
-  G4VUserPhysicsList* physics = new QGSP_BERT();//new PhysicsList();
+  G4VUserPhysicsList* physics = new QGSP_BERT();
   runManager->SetUserInitialization(physics);
 
   // mandatory User Action classes
@@ -72,16 +72,8 @@ int main(int argc,char** argv)
 
   // Initialize G4 kernel
   runManager->Initialize();
-
-#if G4VERSION_NUMBER >= 930
-  // Create the UI session before visualization so Geant4 can select the GUI
-  // driver instead of treating the application as a batch session.
-  G4UIExecutive* ui = nullptr;
-  if (argc == 1)
-    ui = new G4UIExecutive(argc, argv);
-#endif
-
-  // Initialize the visualization manager
+      
+  //Initilize the visualization manager
   G4VisManager* visManager = new G4VisExecutive();
   visManager->Initialize();
      
@@ -98,6 +90,9 @@ int main(int argc,char** argv)
   else {           // interactive mode : define UI session
      
 #if  G4VERSION_NUMBER>=930
+	  //New since G4 9.3: UI executive setups up
+	  //correct UI depending on env variables
+	  G4UIExecutive * ui = new G4UIExecutive(argc,argv);
 	  //If UI has graphics execute special macro: opens OpenGL Qt driver
 	  if (ui->IsGUI())
 		  UImanager->ApplyCommand("/control/execute visQt.mac");
