@@ -1,0 +1,30 @@
+GARFIELD_HOME ?= /home/leostocco/garfieldpp
+GARFIELD_PREFIX ?= $(GARFIELD_HOME)/install
+INCDIR = $(GARFIELD_PREFIX)/include
+LIBDIR = $(GARFIELD_PREFIX)/lib
+
+# Compiler flags
+CFLAGS = -Wall -Wextra -Wno-long-long \
+	`root-config --cflags` \
+	-O3 -fno-common -c \
+	-I$(INCDIR) -I$(INCDIR)/Garfield
+
+# Debug flags
+# CFLAGS += -g
+
+LDFLAGS = -L$(LIBDIR) -Wl,-rpath,$(LIBDIR) -lGarfield -lGarfieldRandom -lMagboltz -lHeed -lDegrade -lneBEM
+LDFLAGS += `root-config --glibs` -lGeom -lgfortran -lm
+# LDFLAGS += -g
+
+RX_Interaction_GEM: RX_Interaction_GEM.C
+	$(CXX) $(CFLAGS) RX_Interaction_GEM.C
+	$(CXX) `root-config --cflags` -o RX_Interaction_GEM RX_Interaction_GEM.o $(LDFLAGS)
+	rm RX_Interaction_GEM.o
+
+clean:
+	rm -f RX_Interaction_GEM RX_Interaction_GEM.o ntuples.root rx_results.root rx_histogram.png output.txt
+
+run:
+	GARFIELD_INSTALL=$(GARFIELD_PREFIX) GARFIELD_HOME=$(GARFIELD_HOME) \
+	LD_LIBRARY_PATH=$(LIBDIR):$(shell root-config --libdir):$$LD_LIBRARY_PATH \
+	./RX_Interaction_GEM $(GAS) $(ENERGY) $(EVENTS) --batch
